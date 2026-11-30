@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BINNARY WITH DIKSHA | Unit I Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="notebook">
+
+  <header class="hero">
+    <div class="top-line">
+      <span>✿ MY DIGITAL STUDY JOURNAL</span>
+      <span class="day-badge">DAY -1</span>
+    </div>
+    <h1>BINNARY WITH DIKSHA</h1>
+    <p class="tagline">Understand the logic. Master the basics. ♡</p>
+    <div class="date-box">
+      <span>📅 THURSDAY</span>
+      <span>15 / OCT / 2026</span>
+      <span>BCA · UNIT I</span>
+    </div>
+    <div class="doodle">✿ ───── ♡ ───── ✿</div>
+  </header>
+
+  <nav class="quick-nav">
+    <a href="#intro">Introduction</a>
+    <a href="#binary">Binary</a>
+    <a href="#arithmetic">Arithmetic</a>
+    <a href="#complements">Complements</a>
+    <a href="#revision">Revision</a>
+  </nav>
+
+  <!-- INTRODUCTION -->
+  <section class="paper" id="intro">
+    <span class="chapter-label">UNIT I · NUMBER SYSTEM</span>
+    <h2>1.1 Introduction 🌿</h2>
+
+    <div class="definition">
+      <strong>📌 What is a Number System?</strong>
+      <p>
+        A number system is a way of representing numbers using digits
+        or symbols according to a particular base (radix).
+        The base tells us how many different digits are available
+        in that number system.
+      </p>
+    </div>
+
+    <h3>Understanding Number Bases</h3>
+    <div class="grid two">
+      <div class="mini-card decimal">
+        <h3>Decimal System</h3>
+        <span class="big-number">Base 10</span>
+        <p>Uses ten digits:</p>
+        <p class="example">0, 1, 2, 3, 4, 5, 6, 7, 8, 9</p>
+        <p>Commonly used by humans in everyday counting.</p>
+      </div>
+      <div class="mini-card binary">
+        <h3>Binary System</h3>
+        <span class="big-number">Base 2</span>
+        <p>Uses only two digits:</p>
+        <p class="example">0 and 1</p>
+        <p>Used by computers and digital systems.</p>
+      </div>
+    </div>
+
+    <div class="diagram">
+      <h3>Same value, different representation</h3>
+      <div class="conversion-flow">
+        <div class="flow-box orange-box">
+          <b>78</b><small>Decimal · Base 10</small>
+        </div>
+        <span class="arrow">⇄</span>
+        <div class="flow-box purple-box">
+          <b>1001110</b><small>Binary · Base 2</small>
+        </div>
+      </div>
+      <p class="muted">
+        Decimal 78 needs 2 digits, while its binary equivalent needs 7 bits.
+      </p>
+    </div>
+
+    <h3>Why do we need different number systems?</h3>
+    <ul class="pretty-list">
+      <li>Humans commonly use decimal numbers.</li>
+      <li>Computers use binary digits, 0 and 1.</li>
+      <li>Binary numbers can become very long.</li>
+      <li>Octal and hexadecimal provide shorter representations of binary values.</li>
+    </ul>
+
+    <div class="rule-box">
+      <strong>🌱 Remember</strong>
+      <p>The base determines the available digits and the place values of a number.</p>
+    </div>
+  </section>
+
+  <!-- BINARY NUMBERS -->
+  <section class="paper" id="binary">
+    <h2>1.2 Binary Numbers 💻</h2>
+
+    <div class="definition">
+      <strong>Definition</strong>
+      <p>
+        The binary number system is a positional number system based
+        on powers of 2. It uses only two digits, 0 and 1.
+        Each binary digit is called a binary digit or <b>bit</b>.
+        Its radix (base) is 2.
+      </p>
+    </div>
+
+    <div class="grid two">
+      <div class="mini-card binary">
+        <h3>Bit = 0</h3>
+        <p>Can represent OFF or LOW in a digital circuit.</p>
+      </div>
+      <div class="mini-card green">
+        <h3>Bit = 1</h3>
+        <p>Can represent ON or HIGH in a digital circuit.</p>
+      </div>
+    </div>
+
+    <h3>Positional Weights of Binary</h3>
+    <p>
+      Positions to the left of the binary point have increasing
+      powers of 2. Positions to the right have decreasing,
+      negative powers of 2.
+    </p>
+
+    <div class="diagram">
+      <p class="muted">Place-value diagram</p>
+      <div class="place-grid">
+        <span>2⁴</span><span>2³</span><span>2²</span>
+        <span>2¹</span><span>2⁰</span><span>.</span>
+        <span>2⁻¹</span><span>2⁻²</span><span>2⁻³</span><span>2⁻⁴</span>
+      </div>
+      <div class="place-grid digits">
+        <span>1</span><span>0</span><span>1</span>
+        <span>1</span><span>0</span><span>.</span>
+        <span>1</span><span>0</span><span>1</span><span>0</span>
+      </div>
+      <p class="answer">Example: (10110.1010)₂</p>
+    </div>
+
+    <h3>Applications of Binary Numbers</h3>
+    <ul class="pretty-list">
+      <li>Digital computers and digital communication.</li>
+      <li>ON and OFF positions of a switch.</li>
+      <li>Presence or absence of a hole in a card.</li>
+      <li>Set and reset states of bistable circuits.</li>
+      <li>Analysis and design of digital circuits.</li>
+    </ul>
+
+    <div class="rule-box">
+      <strong>🧠 Binary mind map</strong>
+      <div class="mind-map">
+        <div class="mind-center">BINARY</div>
+        <div class="mind-branches">
+          <span>Base 2</span>
+          <span>Digits 0, 1</span>
+          <span>Bit</span>
+          <span>Powers of 2</span>
+          <span>Digital circuits</span>
+          <span>Computer language</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BINARY ARITHMETIC -->
+  <section class="paper" id="arithmetic">
+    <h2>1.3 Binary Arithmetic ✍️</h2>
+
+    <div class="definition">
+      <strong>Definition</strong>
+      <p>
+        Binary arithmetic includes the four basic operations:
+        addition, subtraction, multiplication and division.
+        These operations follow specific rules for binary digits.
+      </p>
+    </div>
+
+    <div class="operation-map">
+      <div>＋ Addition</div>
+      <div>− Subtraction</div>
+      <div>× Multiplication</div>
+      <div>÷ Division</div>
+    </div>
+
+    <!-- ADDITION -->
+    <section class="subtopic">
+      <h3>(A) Binary Addition</h3>
+      <p>Binary addition is performed in a similar way to decimal addition, using base-2 rules.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>First bit</th><th>Second bit</th><th>Sum</th><th>Carry</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rule-box">
+        <strong>✦ Addition rules</strong>
+        <p>0 + 0 = 0</p>
+        <p>0 + 1 = 1</p>
+        <p>1 + 0 = 1</p>
+        <p>1 + 1 = 10₂ (write 0, carry 1)</p>
+      </div>
+
+      <details open>
+        <summary>Worked Example · Add (1100111)₂ + (101101)₂</summary>
+        <p>Align the least significant bits on the right.</p>
+        <div class="calculation">
+<pre>   1100111
++  0101101
+-----------
+  10010100</pre>
+        </div>
+        <p class="answer">
+          Answer: (1100111)₂ + (101101)₂ = (10010100)₂
+        </p>
+        <p class="muted">Check: 103 + 45 = 148 in decimal.</p>
+      </details>
+    </section>
+
+    <!-- SUBTRACTION -->
+    <section class="subtopic">
+      <h3>(B) Binary Subtraction</h3>
+      <p>Binary subtraction uses the minuend, subtrahend, difference and borrow.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Minuend</th><th>Subtrahend</th><th>Difference</th><th>Borrow</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+            <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rule-box">
+        <strong>✦ Subtraction rules</strong>
+        <p>0 − 0 = 0</p>
+        <p>0 − 1 = 1 with borrow 1</p>
+        <p>1 − 0 = 1</p>
+        <p>1 − 1 = 0</p>
+      </div>
+
+      <details open>
+        <summary>Worked Example · Subtract 1011 from 11010</summary>
+        <div class="calculation">
+<pre>   11010
+-  01011
+---------
+   01111</pre>
+        </div>
+        <p class="answer">(11010)₂ − (1011)₂ = (01111)₂</p>
+        <p class="muted">Check: 26 − 11 = 15 in decimal.</p>
+      </details>
+    </section>
+
+    <!-- MULTIPLICATION -->
+    <section class="subtopic">
+      <h3>(C) Binary Multiplication</h3>
+      <p>Binary multiplication follows the same general process as decimal multiplication.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Multiplicand</th><th>Multiplier</th><th>Product</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>0</td><td>0</td></tr>
+            <tr><td>0</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>0</td><td>0</td></tr>
+            <tr><td>1</td><td>1</td><td>1</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rule-box">
+        <strong>✦ Multiplication rules</strong>
+        <p>0 × 0 = 0</p>
+        <p>0 × 1 = 0</p>
+        <p>1 × 0 = 0</p>
+        <p>1 × 1 = 1</p>
+      </div>
+
+      <details open>
+        <summary>Worked Example · Multiply 1010 by 1101</summary>
+        <div class="calculation">
+<pre>       1010
+    ×  1101
+    --------
+       1010
+      0000
+     1010
++   1010
+    --------
+   10000010</pre>
+        </div>
+        <p class="answer">(1010)₂ × (1101)₂ = (10000010)₂</p>
+        <p class="muted">Check: 10 × 13 = 130 in decimal.</p>
+      </details>
+    </section>
+
+    <!-- DIVISION -->
+    <section class="subtopic">
+      <h3>(D) Binary Division</h3>
+      <p>
+        Binary division follows the same general long-division process
+        as decimal division. The quotient and remainder are expressed in binary.
+      </p>
+
+      <div class="rule-box">
+        <strong>✦ Division rules</strong>
+        <p>0 ÷ 1 = 0</p>
+        <p>1 ÷ 1 = 1</p>
+        <p>0 ÷ 0 is undefined.</p>
+        <p>Division by zero is not allowed.</p>
+      </div>
+
+      <details open>
+        <summary>Worked Example · Divide 100110001 by 1011</summary>
+        <p>Dividend = 100110001₂; Divisor = 1011₂.</p>
+        <div class="calculation">
+<pre>Quotient = 11011
+Remainder = 01000
+
+100110001₂ ÷ 1011₂
+= 11011₂ remainder 01000₂</pre>
+        </div>
+        <p class="answer">Quotient = (11011)₂, Remainder = (1000)₂</p>
+        <p class="muted">
+          Check: 305 ÷ 11 = 27 remainder 8 in decimal.
+        </p>
+      </details>
+    </section>
+  </section>
+
+  <!-- COMPLEMENTS -->
+  <section class="paper" id="complements">
+    <h2>1.4 1’s and 2’s Complements 🌸</h2>
+
+    <div class="definition">
+      <strong>Why are complements used?</strong>
+      <p>
+        Complements provide a way to represent negative binary numbers
+        and perform subtraction using binary addition in digital circuits.
+      </p>
+    </div>
+
+    <!-- ONE'S -->
+    <section class="subtopic">
+      <h3>(A) 1’s Complement</h3>
+      <p>
+        The 1’s complement of a binary number is obtained by replacing
+        every 1 with 0 and every 0 with 1.
+      </p>
+
+      <div class="diagram">
+        <h3>Flip every bit</h3>
+        <div class="complement-row">
+          <span>Original</span>
+          <b>0101</b>
+        </div>
+        <div class="complement-row">
+          <span>1’s complement</span>
+          <b>1010</b>
+        </div>
+      </div>
+
+      <details open>
+        <summary>Example · Find the 1’s complement of 110010</summary>
+        <div class="calculation">
+<pre>Original:         110010
+Flip every bit:   001101</pre>
+        </div>
+        <p class="answer">1’s complement = 001101</p>
+      </details>
+
+      <div class="tip">
+        Remember: 1 becomes 0, and 0 becomes 1.
+      </div>
+    </section>
+
+    <!-- TWO'S -->
+    <section class="subtopic">
+      <h3>(B) 2’s Complement</h3>
+      <p>
+        The 2’s complement of a binary number is obtained by adding 1
+        to its 1’s complement.
+      </p>
+
+      <div class="diagram">
+        <h3>Two simple steps</h3>
+        <div class="step-flow">
+          <div class="step-box">Original<br><b>0101</b></div>
+          <span>→</span>
+          <div class="step-box">1’s complement<br><b>1010</b></div>
+          <span>→</span>
+          <div class="step-box">Add 1<br><b>1011</b></div>
+        </div>
+        <p class="answer">2’s complement of 0101 = 1011</p>
+      </div>
+
+      <div class="rule-box">
+        <strong>Why is 2’s complement useful?</strong>
+        <p>
+          It allows digital circuits to perform subtraction by adding
+          the 2’s complement of the number being subtracted.
+        </p>
+      </div>
+    </section>
+
+    <!-- SUBTRACTION POSITIVE -->
+    <section class="subtopic">
+      <h3>(C) Subtraction Using 2’s Complement</h3>
+
+      <div class="definition">
+        <strong>Case 1 · Result is Positive</strong>
+        <p>Calculate 9 − 7 using 4-bit binary numbers.</p>
+      </div>
+
+      <div class="calculation">
+<pre>9 = 1001
+7 = 0111
+
+1's complement of 0111 = 1000
+2's complement of 0111 = 1001
+
+   1001
++  1001
+--------
+  10010</pre>
+      </div>
+
+      <p>
+        Discard the final carry and keep the remaining four bits.
+      </p>
+      <p class="answer">Result = 0010₂ = +2₁₀</p>
+    </section>
+
+    <!-- SUBTRACTION NEGATIVE -->
+    <section class="subtopic">
+      <h3>(D) Subtraction When the Result is Negative</h3>
+
+      <div class="definition">
+        <strong>Case 2 · Result is Negative</strong>
+        <p>Calculate 7 − 9 using 4-bit binary numbers.</p>
+      </div>
+
+      <div class="calculation">
+<pre>7 = 0111
+9 = 1001
+
+1's complement of 1001 = 0110
+2's complement of 1001 = 0111
+
+   0111
++  0111
+--------
+   1110</pre>
+      </div>
+
+      <p>
+        There is no final carry. In 4-bit 2’s-complement arithmetic,
+        the result 1110 represents −2.
+      </p>
+
+      <div class="diagram">
+        <h3>Recover the magnitude</h3>
+        <div class="complement-row">
+          <span>Binary result</span><b>1110</b>
+        </div>
+        <div class="complement-row">
+          <span>Invert all bits</span><b>0001</b>
+        </div>
+        <div class="complement-row">
+          <span>Add 1</span><b>0010</b>
+        </div>
+        <p class="answer">Magnitude = 2, so the result = −2</p>
+      </div>
+    </section>
+
+    <!-- FINAL CARRY RULE -->
+    <div class="rule-box">
+      <strong>⭐ Important exam rule</strong>
+      <p><b>If a final carry is generated:</b> discard it; the result is positive in this method.</p>
+      <p><b>If no final carry is generated:</b> the result is negative in this method; take the 2’s complement of the result to find its magnitude.</p>
+      <p class="muted">
+        These rules assume fixed-width operands and that the signed result
+        fits within the chosen number of bits.
+      </p>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="paper" id="revision">
+    <h2>Quick Revision & Self-Test 🧠</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Topic</th><th>Remember</th></tr></thead>
+        <tbody>
+          <tr><td>Number base</td><td>Number of available digits</td></tr>
+          <tr><td>Binary</td><td>Base 2; digits 0 and 1</td></tr>
+          <tr><td>Addition</td><td>1 + 1 = 10₂</td></tr>
+          <tr><td>Subtraction</td><td>0 − 1 requires a borrow</td></tr>
+          <tr><td>Multiplication</td><td>1 × 1 = 1</td></tr>
+          <tr><td>Division</td><td>Find quotient and remainder</td></tr>
+          <tr><td>1’s complement</td><td>Invert every bit</td></tr>
+          <tr><td>2’s complement</td><td>1’s complement + 1</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Check what you remember</h3>
+    <label class="check-item">
+      <input type="checkbox">
+      <span>I can explain number bases and why computers use binary.</span>
+    </label>
+    <label class="check-item">
+      <input type="checkbox">
+      <span>I can draw the binary positional-weight diagram.</span>
+    </label>
+    <label class="check-item">
+      <input type="checkbox">
+      <span>I know all four binary arithmetic tables.</span>
+    </label>
+    <label class="check-item">
+      <input type="checkbox">
+      <span>I can calculate 1’s and 2’s complements.</span>
+    </label>
+    <label class="check-item">
+      <input type="checkbox">
+      <span>I can solve positive and negative subtraction examples.</span>
+    </label>
+
+    <div class="final-note">
+      <p>♡ Close your eyes and remember what you learned today.</p>
+      <p class="handwriting">You don't have to learn everything at once.</p>
+      <p class="handwriting">Understand one concept, then move to the next. 🌿</p>
+      <strong>— BINNARY WITH DIKSHA ✿</strong>
+    </div>
+  </section>
+
+  <footer>
+    <p>MADE WITH ♡ FOR LEARNING</p>
+    <p>UNIT I · NUMBER SYSTEM</p>
+    <p>INTRODUCTION · BINARY · ARITHMETIC · COMPLEMENTS</p>
+  </footer>
+</div>
+</body>
+</html>

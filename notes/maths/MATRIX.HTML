@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matrix Algebra | BCA Notes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="navbar">
+    <a href="#top" class="brand">✿ Study With Diksha <small>BCA Mathematics</small></a>
+    <div class="nav-links">
+      <a href="#intro">Introduction</a>
+      <a href="#equality">Equality</a>
+      <a href="#types">Types</a>
+    </div>
+  </nav>
+
+  
+
+<div class="date-card">
+  <span class="date-icon">📅</span>
+  <div>
+    <p class="date-label">DAY - 1 </p>
+    <h3>Saturday</h3>
+    <p>17 October 2026</p>
+  </div>
+</div>
+
+
+
+  <div class="hero-content">
+    <p class="eyebrow">✦ YOUR PRETTY STUDY SPACE ✦</p>
+    <h1>Matrix <span>Algebra</span></h1>
+    <p>Beautiful notes, simple explanations and examples for BCA mathematics revision.</p>
+    <a class="primary-btn" href="#intro">Start Learning ↓</a>
+    <div class="doodle">A = [ aᵢⱼ ]</div>
+  </div>
+  <p class="hero-bottom">✿ Learn it once. Revise it confidently. ✿</p>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3>QUICK JUMP ✎</h3>
+    <a href="#intro">01 · Introduction</a>
+    <a href="#equality">02 · Equality of Matrix</a>
+    <a href="#types">03 · Types of Matrix</a>
+    <a href="#revision">04 · Quick Revision</a>
+    <div class="tip">💡 <b>Remember!</b><br>Order = Rows × Columns</div>
+  </aside>
+
+  <main>
+    <!-- INTRODUCTION -->
+    <section id="intro" class="section">
+      <p class="kicker">THE BASICS · 01</p>
+      <h2>Introduction to Matrix</h2>
+
+      <article class="paper">
+        <span class="label">✎ Original Slide Notes</span>
+
+        <p>In General, we write matrix as</p>
+
+        <div class="matrix-board">
+          <span class="math">A =</span>
+          <div class="matrix grid3">
+            <span>a₁₁</span><span>a₁₂</span><span>a₁₃</span>
+            <span>a₂₁</span><span>a₂₂</span><span>a₂₃</span>
+            <span>a₃₁</span><span>a₃₂</span><span>a₃₃</span>
+          </div>
+          <span class="order">3 × 3</span>
+        </div>
+
+        <p>So, element in any (i, j)<sup>th</sup> position is a<sub>ij</sub>. The order or dimension of this matrix is a 3 x 3 (“3 by 3”).</p>
+
+        <p>A matrix with m rows and n columns is called an m by n matrix, written m x n. The pair of numbers m and n is called the size of the matrix.</p>
+
+        <div class="hand-note">First number = rows ✎<br>Second number = columns</div>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <div class="symbol">↔</div>
+            <h3>Rows</h3>
+            <p>Horizontal entries</p>
+          </div>
+          <div class="info-box">
+            <div class="symbol">↕</div>
+            <h3>Columns</h3>
+            <p>Vertical entries</p>
+          </div>
+          <div class="info-box">
+            <div class="symbol">#</div>
+            <h3>Order</h3>
+            <p>m × n</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <b>Example:</b> A matrix with 2 rows and 3 columns has order 2 × 3.
+          <div class="matrix grid3 small">
+            <span>1</span><span>2</span><span>3</span>
+            <span>4</span><span>5</span><span>6</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- EQUALITY -->
+    <section id="equality" class="section">
+      <p class="kicker">COMPARE CAREFULLY · 02</p>
+      <h2>Equality of Matrix</h2>
+
+      <article class="paper">
+        <span class="label">✎ Original Slide Notes</span>
+
+        <p>Two matrix A and B are equal, written A = B, if they have the same size and if corresponding elements are equal. Thus, the equality of two m x n matrices is equivalent to a system of mn equalities, one for each corresponding pair of elements.</p>
+
+        <div class="compare">
+          <div>
+            <h3>Matrix A</h3>
+            <div class="matrix grid2">
+              <span>a</span><span>b</span>
+              <span>c</span><span>d</span>
+            </div>
+            <small>2 × 2</small>
+          </div>
+          <div class="not-equal">≠</div>
+          <div>
+            <h3>Matrix B</h3>
+            <div class="matrix grid2">
+              <span>a</span><span>c</span>
+              <span>b</span><span>d</span>
+            </div>
+            <small>2 × 2</small>
+          </div>
+        </div>
+
+        <div class="callout pink">
+          <b>Important rule:</b> Two matrix are equal only if their orders and every corresponding element are equal.
+        </div>
+
+        <h3 class="hand-heading">Worked Example ✎</h3>
+        <p>If A = [1  2; 3  4] and B = [1  2; 3  4], then A = B because both matrix have the same order and corresponding elements.</p>
+      </article>
+    </section>
+
+    <!-- TYPES OF MATRICES -->
+    <section id="types" class="section">
+      <p class="kicker">KNOW THE DIFFERENCE · 03</p>
+      <h2>Types of Matrices</h2>
+      <p class="subtitle">Click a topic to jump directly to its notes.</p>
+
+      <div class="topic-links">
+        <a href="#row">01 Row</a>
+        <a href="#column">02 Column</a>
+        <a href="#square">03 Square</a>
+        <a href="#diagonal">04 Diagonal</a>
+        <a href="#identity">05 Identity</a>
+        <a href="#null">06 Null</a>
+        <a href="#scalar">07 Scalar</a>
+        <a href="#symmetric">08 Symmetric</a>
+        <a href="#skew">09 Skew-Symmetric</a>
+      </div>
+
+      <div class="type-grid">
+
+        <article class="type-card lilac" id="row">
+          <span class="number">01</span>
+          <h3>Row Matrix</h3>
+          <p><b>Definition:</b> A matrix which has only one row is called row matrix.</p>
+          <div class="matrix grid3">
+            <span>2</span><span>3</span><span>5</span>
+          </div>
+          <p class="hand-note">Only one horizontal row!</p>
+          <p class="example">Order: 1 × 3</p>
+        </article>
+
+        <article class="type-card mint" id="column">
+          <span class="number">02</span>
+          <h3>Column Matrix</h3>
+          <p><b>Definition:</b> A matrix which has only one column is called column matrix.</p>
+          <div class="matrix grid1">
+            <span>1</span><span>3</span><span>2</span>
+          </div>
+          <p class="hand-note">Only one vertical column!</p>
+          <p class="example">Order: 3 × 1</p>
+        </article>
+
+        <article class="type-card peach" id="square">
+          <span class="number">03</span>
+          <h3>Square Matrix</h3>
+          <p><b>Definition:</b> Number of rows is equal to number of columns.</p>
+          <div class="matrix grid2">
+            <span>1</span><span>3</span>
+            <span>6</span><span>2</span>
+          </div>
+          <p class="hand-note">Rows = Columns</p>
+          <p class="example">Order: 2 × 2</p>
+        </article>
+
+        <article class="type-card blue" id="diagonal">
+          <span class="number">04</span>
+          <h3>Diagonal Matrix</h3>
+          <p><b>Definition:</b> A square matrix which has only diagonal elements and non-diagonal elements are ‘0’ is called diagonal Matrix.</p>
+          <div class="matrix grid3 diagonal">
+            <span>2</span><span>0</span><span>0</span>
+            <span>0</span><span>3</span><span>0</span>
+            <span>0</span><span>0</span><span>1</span>
+          </div>
+          <p class="hand-note">Non-diagonal entries = 0</p>
+        </article>
+
+        <article class="type-card yellow" id="identity">
+          <span class="number">05</span>
+          <h3>Identity Matrix / Unit Matrix </h3>
+          <p><b>Definition:</b> A square matrix which has diagonal elements as ‘1’ and non-diagonal elements are ‘0’ is called identity Matrix.</p>
+          <div class="matrix grid2 diagonal">
+            <span>1</span><span>0</span>
+            <span>0</span><span>1</span>
+          </div>
+          <p class="hand-note">Diagonal entries = 1</p>
+        </article>
+
+        <article class="type-card rose" id="null">
+          <span class="number">06</span>
+          <h3>Null Matrix</h3>
+          <p><b>Definition:</b> A matrix in which all elements are ‘0’ is called null matrix or zero matrix.</p>
+          <div class="matrix grid3">
+            <span>0</span><span>0</span><span>0</span>
+            <span>0</span><span>0</span><span>0</span>
+          </div>
+          <p class="hand-note">Every entry is zero!</p>
+        </article>
+
+        <article class="type-card lavender" id="scalar">
+          <span class="number">07</span>
+          <h3>Scalar Matrix</h3>
+          <p><b>Definition:</b> A diagonal matrix whose all diagonal elements are equal is called scalar matrix.</p>
+          <div class="matrix grid3 diagonal">
+            <span>5</span><span>0</span><span>0</span>
+            <span>0</span><span>5</span><span>0</span>
+            <span>0</span><span>0</span><span>5</span>
+          </div>
+          <p class="hand-note">All diagonal values are equal.</p>
+        </article>
+
+        <article class="type-card aqua" id="symmetric">
+          <span class="number">08</span>
+          <h3>Symmetric Matrix</h3>
+          <p><b>Definition:</b> A square matrix is said to be symmetric matrix if its (i, j)<sup>th</sup> element is same as its (j, i)<sup>th</sup> element. i.e. a<sub>ij</sub> = a<sub>ji</sub></p>
+          <div class="matrix grid2">
+            <span>1</span><span>2</span>
+            <span>2</span><span>3</span>
+          </div>
+          <p class="hand-note">Mirror values across the diagonal.</p>
+        </article>
+
+        <article class="type-card mauve" id="skew">
+          <span class="number">09</span>
+          <h3>Skew-Symmetric Matrix</h3>
+          <p><b>Definition:</b> A square matrix is said to be skew symmetric matrix if its (i, j)<sup>th</sup> element is equal to negative of (j, i)<sup>th</sup> element. i.e. a<sub>ij</sub> = −a<sub>ji</sub></p>
+          <div class="matrix grid2">
+            <span>0</span><span>4</span>
+            <span>-4</span><span>0</span>
+          </div>
+          <p class="hand-note">Opposite signs; diagonal entries are zero.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- REVISION -->
+    <section id="revision" class="section">
+      <p class="kicker">EXAM TIME · 04</p>
+      <h2>Quick Revision Sheet</h2>
+
+      <div class="revision">
+        <div><span>01</span><p><b>Order:</b> Rows × columns.</p></div>
+        <div><span>02</span><p><b>Equality:</b> Same order and same corresponding entries.</p></div>
+        <div><span>03</span><p><b>Identity:</b> Diagonal entries are 1; others are 0.</p></div>
+        <div><span>04</span><p><b>Symmetric:</b> a<sub>ij</sub> = a<sub>ji</sub>.</p></div>
+        <div><span>05</span><p><b>Skew-symmetric:</b> a<sub>ij</sub> = −a<sub>ji</sub>.</p></div>
+      </div>
+      <p class="final-note">✿ You’ve got this! Understand the definitions and practise identifying each matrix.</p>
+    
+    
+<div class="reflection-note">
+  <span class="reflection-icon">✦</span>
+
+
+<img
+  src="tanjiro.png"
+  alt="Tanjiro performing Hinokami Kagura"
+  class="tanjiro-picture"
+/>
+
+
+  <h3>Close Your Eyes & Reflect</h3>
+  <p>Close your eyes and remember what you learned today.</p>
+  <p class="reflection-subtitle">
+    Recall every concept, every formula, and every little thing you understood.
+    Learning is not just about reading — it is about remembering.
+  </p>
+  <span class="reflection-signature">Take a deep breath. Trust your learning. ♡</span>
+</div>
+
+    
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span class="footer-logo">D</span>
+  <p>Made by Diksha for BCA Mathematics</p>
+  <a href="#top">Back to Top ↑</a>
+</footer>
+
+
+</body>
+</html>

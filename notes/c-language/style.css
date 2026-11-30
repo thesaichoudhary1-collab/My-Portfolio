@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Nunito:wght@400;600;700;800&display=swap');
+:root{--ink:#35483d;--green:#52785b;--line:#d7e4d2}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:18px/1.7 'Kalam',cursive;background:#f1f2e8 radial-gradient(#a9bea4 .8px,transparent .8px);background-size:18px 18px}
+.page{width:min(1120px,94%);margin:28px auto;background:#fffdf7;border:2px solid #d9e6d5;border-radius:26px;overflow:hidden;box-shadow:0 16px 45px #304d3819}
+.hero{position:relative;text-align:center;padding:44px 22px 34px;background:linear-gradient(135deg,#e2f0e3,#fff5e5 55%,#f9e4eb);border-bottom:2px dashed #b7ceb4}
+.flower{position:absolute;color:#86a88a;font-size:34px}.left{top:18px;left:7%}.right{top:22px;right:8%}
+.eyebrow{font:700 13px 'Nunito',sans-serif;letter-spacing:3px;color:#718d73;margin:0}
+.hero h1{font:700 clamp(34px,6vw,62px)/1.15 'Patrick Hand',cursive;color:#4f7959;margin:12px 0 0;text-shadow:2px 2px white}
+.hero h2{font:700 25px 'Patrick Hand',cursive;color:#718a69;margin:0;letter-spacing:2px}
+.tagline{margin:12px 0;color:#647c67}.date{display:inline-block;background:#fffefa;border:1px solid #c9ddc5;border-radius:30px;padding:6px 17px;box-shadow:3px 4px 0 #cbdcc7;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:17px}.tags span{border-radius:20px;background:#ffffffb8;border:1px solid #d5e3d1;padding:3px 12px;font-size:14px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:15px;background:#fffef9;border-bottom:1px dashed var(--line)}
+nav a{text-decoration:none;color:#4f7056;background:#f0f6eb;border:1px solid #d3e1cf;border-radius:25px;padding:5px 13px;font-size:15px;transition:.2s}nav a:hover{background:#dfeedd;transform:translateY(-2px)}
+main{padding:25px}.section{margin:18px 0 48px;scroll-margin-top:15px}
+.heading{display:flex;align-items:center;gap:15px;margin-bottom:20px}.num{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:17px 17px 17px 5px;color:white;background:#709779;box-shadow:3px 4px 0 #d1e2ca;font:700 22px 'Patrick Hand',cursive}
+.heading small{color:#91a68b;font:700 11px 'Nunito',sans-serif;letter-spacing:2px}.heading h2{color:#4d7657;font:700 clamp(27px,4vw,37px)/1.2 'Patrick Hand',cursive;margin:0}
+.paper,.card,.diagram,.code,.property,.quiz,.study-note{border:1.5px solid var(--line);border-radius:19px;padding:20px 22px}
+.paper{background:#fffefa;box-shadow:0 7px 22px #415a4510}.sage{background:#f0f7ed}.pink{background:#fff0f3}.blue{background:#edf5fc}.yellow{background:#fff7df}.lilac{background:#f3eefb}.cream{background:#fffaf0}
+.paper p{margin:0 0 13px}.paper p:last-child{margin-bottom:0}ul,ol{padding-left:26px;margin:8px 0 0}li{margin:5px 0}li::marker{color:#7da080}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:16px}.card{background:#fffefa}.card h3,.property h3{color:#4e7458;font-size:23px;margin:0 0 7px;line-height:1.3}.card p{margin:5px 0 0}.emoji{font-size:30px}
+.diagram{margin-top:18px;background:#f8f8ef;border-style:dashed;border-color:#c7d8c0;text-align:center}.diagram h3{margin:0 0 18px;color:#52785b;font-size:24px}.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}.flow span{display:grid;place-items:center;min-height:48px;padding:8px 15px;font:700 15px 'Nunito',sans-serif;background:white;border:2px solid #7fa286;color:#385d44}.flow b{color:#7ca383;font-size:24px}.term{border-radius:28px;background:#e7f2e5!important}.io{background:#e9f3fc!important;border-color:#88abc9!important;transform:skew(-8deg)}.process{background:#fff3cf!important;border-color:#d6bd69!important}.result{background:#fcebf0!important;border-color:#d9a6b5!important;border-radius:10px}.caption{color:#788979;font-size:15px;margin:16px 0 0}
+.code{padding:18px}.code h3{margin:0 0 10px;font-size:24px}.code pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 'Nunito',sans-serif;margin:0;padding:13px;border-radius:12px;background:#fffefa}.bad{background:#fff0f0;border-color:#e9c4c4}.bad h3{color:#b56b63}.bad pre{border-left:4px solid #c98177}.good{background:#edf7ed;border-color:#c8dfc7}.good h3{color:#4f7959}.good pre{border-left:4px solid #78a57d}.code span{display:inline-block;margin-top:10px;font-size:14px;padding:2px 10px;border-radius:20px;background:#ffffffb8}
+.note{margin-top:15px;background:#fff5d6;border-left:5px solid #dfc76f;border-radius:12px;padding:13px 16px}.property-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.property{position:relative}.property:last-child{grid-column:1/-1}.property>span{float:right;font:700 28px 'Patrick Hand',cursive;color:#93ad91}.property h3{margin-top:7px}.property p{margin:7px 0}.extra{font-size:16px;color:#65776a}
+.flowchart{display:flex;flex-direction:column;align-items:center;gap:5px}.flowchart>b{font-size:24px;color:#7ca383;line-height:1.2}.diamond{width:115px;height:80px;transform:rotate(45deg);display:grid;place-items:center;background:#fff5d8;border:2px solid #d3bb67;margin:15px}.diamond span{transform:rotate(-45deg);font:700 12px 'Nunito',sans-serif}.branches{display:flex;justify-content:center;gap:45px;width:100%}.branches>div{display:flex;flex-direction:column;align-items:center;gap:4px}.branches small{font:800 13px 'Nunito',sans-serif;padding:1px 12px;border-radius:15px;background:#dff1df;color:#3f7549}.branches>div+div small{background:#ffe5e9;color:#a85869}
+.symbols{display:grid;gap:12px}.symbol-row{display:grid;grid-template-columns:180px 1fr;align-items:center;gap:20px;background:#fffefa;border:1px solid #dce6d8;border-radius:17px;padding:16px}.symbol-row:nth-child(odd){background:#f7f9f0}.symbol-row h3{color:#4e7458;font-size:23px;margin:0 0 3px}.symbol-row p{margin:4px 0}.art{min-height:95px;display:grid;place-items:center}.shape{display:grid;place-items:center;text-align:center;width:125px;min-height:52px;padding:8px;background:white;border:2px solid #71987a;color:#4c7054;font:700 13px 'Nunito',sans-serif}.terminator-shape{border-radius:30px;background:#e8f3e7}.io-shape{transform:skew(-15deg);background:#eaf4fc;border-color:#8db0cc}.process-shape{background:#fff4d4;border-color:#d4bd70}.decision-shape{width:70px;height:70px;min-height:70px;transform:rotate(45deg);background:#fff4d4;border-color:#d4bd70}.decision-shape span{transform:rotate(-45deg)}.predefined-shape{border:4px double #71987a;background:#f0f7ed}.connector-shape{width:62px;height:62px;min-height:62px;border-radius:50%;background:#f9e9ef;border-color:#d9a7b6}.offpage-shape{width:65px;min-height:72px;background:#edf5fc;border-color:#8db0cc;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%)}.flowline{font:700 50px 'Nunito',sans-serif;color:#6f9678}
+.mindmap{padding:23px;background:#f6f8ee;border:2px dashed #c4d6bd;border-radius:22px;text-align:center}.root{display:inline-block;background:#537b5c;color:white;border-radius:18px;padding:12px 22px;font:700 22px 'Patrick Hand',cursive;box-shadow:4px 5px 0 #ccddc5}.stem{width:2px;height:24px;background:#a6c1a1;margin:auto}.branches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.branch{border:1px solid #d7e4d2;border-radius:15px;padding:13px 9px;background:white}.branch h3{font-size:19px;margin:0 0 7px;color:#4f7658}.branch p{margin:3px 0;font-size:15px}
+.quiz{background:#fffdf7;margin-top:17px}.quiz h3{color:#52785b;margin-top:0;font-size:23px}details{background:#f3f7ed;border:1px solid #d8e5d2;border-radius:12px;padding:12px 15px;margin:9px 0}details[open]{background:#fff0f3;border-color:#e7c6ce}summary{cursor:pointer;color:#4e7356;font-weight:700}summary:hover{color:#ad7182}details p{padding:7px 8px 0;margin:0}
+.study-note{margin-top:16px;background:#fff0f3;border-color:#e8c8d0;border-left:5px solid #d7a1b0}.study-note b{color:#9b6273;font-size:20px}.study-note p{margin-bottom:0}
+footer{text-align:center;padding:27px 16px;background:#e7f0e3;border-top:2px dashed #b6cdb1}.footer-flowers{font-size:27px;margin:0}footer h2{font:700 28px 'Patrick Hand',cursive;color:#52785b;margin:5px 0}footer p{margin:3px 0}.foot-date{font-size:15px;color:#728671}
+@media(max-width:780px){.page{width:96%;margin:10px auto;border-radius:18px}main{padding:15px}.cols,.property-grid{grid-template-columns:1fr}.property:last-child{grid-column:auto}.branches{gap:18px}.symbols .symbol-row{grid-template-columns:1fr;gap:5px}.art{min-height:78px}.flow{gap:7px}.flow span{font-size:13px;padding:7px 10px}.heading{gap:10px}.num{flex-basis:43px;height:43px}}
+@media(max-width:440px){body{font-size:16px}.hero{padding:35px 13px 25px}.eyebrow{font-size:11px;letter-spacing:1.5px}.hero h2{font-size:21px}.flower{font-size:23px}.branches{gap:12px}.branches>div{min-width:0}.flow{flex-direction:column}}
+@media print{body{background:white}.page{width:100%;margin:0;box-shadow:none;border:none}nav{display:none}.paper,.card,.property,.symbol-row,.diagram{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+
+
+/* ===== CONTENT PAGE: MATCHING HANDWRITTEN THEME ===== */
+
+.content-paper {
+  background: #fffdf5;
+  border: 2px solid #d7e4d2;
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 5px 6px 0 #e8efe2;
+  position: relative;
+  overflow: hidden;
+}
+
+.content-paper::before {
+  content: "✿";
+  position: absolute;
+  right: 18px;
+  top: 8px;
+  color: #d8b3be;
+  font-size: 38px;
+  opacity: 0.7;
+}
+
+.content-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 2px dashed #d5e2cf;
+}
+
+.content-top > span {
+  font-size: 38px;
+  background: #edf5e9;
+  padding: 10px;
+  border-radius: 16px;
+}
+
+.content-top h3 {
+  margin: 0;
+  color: #52785b;
+  font: 700 27px "Patrick Hand", cursive;
+}
+
+.content-top p {
+  margin: 0;
+  color: #91a68b;
+  font: 700 11px "Nunito", sans-serif;
+  letter-spacing: 1.5px;
+}
+
+.topic-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.topic-columns ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.topic-columns li {
+  padding: 8px 10px 8px 29px;
+  margin: 5px 0;
+  background: #f2f7ed;
+  border-radius: 11px;
+  border-left: 3px solid #a4c39e;
+  position: relative;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.topic-columns li::before {
+  content: "✿";
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  color: #b17f91;
+}
+
+.content-footer {
+  margin-top: 22px;
+  padding: 12px;
+  background: #fff0f3;
+  color: #986b79;
+  border-radius: 13px;
+  text-align: center;
+  border: 1px dashed #e2bdc8;
+}
+
+
+/* ===== PSEUDOCODE NOTES ===== */
+
+.pseudo-paper {
+  background-color: #fffdf8;
+  border: 1.5px solid #e3d9c5;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 4px 5px 0 #f0e9dc;
+  line-height: 1.8;
+  position: relative;
+}
+
+.pseudo-label {
+  display: inline-block;
+  color: #a86f7d;
+  background: #fff0f3;
+  padding: 5px 13px;
+  border-radius: 20px;
+  font: 700 12px "Nunito", sans-serif;
+  letter-spacing: 1px;
+  margin-bottom: 13px;
+}
+
+.pseudo-paper p {
+  margin: 0 0 15px;
+}
+
+.pseudo-paper p:last-child {
+  margin-bottom: 0;
+}
+
+.pseudo-paper em {
+  color: #a35f78;
+  font-weight: bold;
+}
+
+.pseudo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.pseudo-card {
+  padding: 20px;
+  border: 1.5px solid #d8e5d3;
+  border-radius: 19px;
+  background: #f0f7ed;
+}
+
+.pseudo-card:nth-child(2) {
+  background: #fff0f3;
+  border-color: #e8cbd2;
+}
+
+.pseudo-icon {
+  font-size: 29px;
+}
+
+.pseudo-card h3,
+.pseudo-example h3 {
+  color: #52785b;
+  font: 700 24px "Patrick Hand", cursive;
+  margin: 5px 0 10px;
+}
+
+.pseudo-card p {
+  margin: 0;
+}
+
+.pseudo-card ul {
+  padding-left: 21px;
+  margin-bottom: 0;
+}
+
+.pseudo-example {
+  margin-top: 18px;
+  padding: 22px;
+  background: #f5f1fc;
+  border: 1.5px dashed #cfc0e5;
+  border-radius: 20px;
+}
+
+.pseudo-example h3 {
+  margin-top: 0;
+  color: #78669c;
+}
+
+.example-subtitle {
+  color: #8c7ba9;
+  margin-top: -5px;
+}
+
+.pseudo-steps {
+  display: grid;
+  gap: 9px;
+  max-width: 420px;
+  margin: 16px auto;
+}
+
+.pseudo-steps div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 10px 14px;
+  background: #fffdf9;
+  border: 1px solid #e1d8ef;
+  border-radius: 12px;
+  font: 700 15px "Nunito", sans-serif;
+}
+
+.pseudo-steps span {
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  color: white;
+  background: #9c8abb;
+}
+
+.example-note {
+  padding: 12px;
+  margin-bottom: 0;
+  border-radius: 12px;
+  background: #fffdf9;
+  color: #665b7c;
+  font-size: 16px;
+}
+
+
+/* RESPONSIVE: PHONE AND TABLET */
+
+@media (max-width: 650px) {
+  .topic-columns,
+  .pseudo-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .content-paper,
+  .pseudo-paper,
+  .pseudo-example {
+    padding: 17px;
+  }
+
+  .content-top h3 {
+    font-size: 24px;
+  }
+
+  .topic-columns li {
+    font-size: 16px;
+  }
+}

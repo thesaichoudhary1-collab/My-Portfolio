@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BINNARY WITH DIKSHA | Number System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="notebook">
+
+    <!-- FIXED NOTEBOOK HEADER -->
+    <header class="hero">
+      <div class="top-line">
+        <span>✿ MY DIGITAL STUDY JOURNAL</span>
+        <span class="day-badge">DAY - 1</span>
+      </div>
+
+      <h1>BINNARY WITH DIKSHA</h1>
+      <p class="tagline">Learn it slowly, understand it deeply ✨</p>
+
+      <div class="date-box">
+        <span>📅 THURSDAY</span>
+        <span>15 / OCT / 2026</span>
+        <span>UNIT - I</span>
+      </div>
+
+      <div class="doodle">✿ ───── ♡ ───── ✿</div>
+    </header>
+
+    <!-- TITLE -->
+    <section class="paper intro">
+      <span class="chapter-label">CHAPTER 1.7</span>
+      <h2>Inter-Conversions of Number Systems</h2>
+      <p class="handwriting">
+        "Different representation, same value!"
+      </p>
+
+      <div class="definition">
+        <strong>📌 Introduction</strong>
+        <p>
+          Inter-conversion of number systems is the process of
+          converting a number from one number system to another,
+          such as decimal to binary, octal to decimal, binary to
+          hexadecimal, and so on, without changing its actual value.
+        </p>
+      </div>
+
+      <div class="concept-row">
+        <span class="pill purple">Binary · Base 2</span>
+        <span class="pill orange">Decimal · Base 10</span>
+        <span class="pill blue">Octal · Base 8</span>
+        <span class="pill pink">Hex · Base 16</span>
+      </div>
+    </section>
+
+    <!-- MIND MAP -->
+    <section class="paper">
+      <h2>01. Conversion Mind Map 🧠</h2>
+      <p class="muted">One topic → four number systems → multiple routes.</p>
+
+      <div class="mindmap">
+        <div class="mind-center">NUMBER<br>SYSTEM<br>CONVERSIONS</div>
+
+        <div class="mind-branches">
+          <div class="mind-node binary-node">
+            <b>01 · BINARY</b>
+            <span>Base 2</span>
+            <small>0 and 1</small>
+          </div>
+
+          <div class="mind-node decimal-node">
+            <b>02 · DECIMAL</b>
+            <span>Base 10</span>
+            <small>0 to 9</small>
+          </div>
+
+          <div class="mind-node octal-node">
+            <b>03 · OCTAL</b>
+            <span>Base 8</span>
+            <small>0 to 7</small>
+          </div>
+
+          <div class="mind-node hex-node">
+            <b>04 · HEXADECIMAL</b>
+            <span>Base 16</span>
+            <small>0 to 9 and A to F</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="rule-box">
+        <strong>🌿 Remember these two main methods</strong>
+        <p><b>Integer → Decimal:</b> Multiply each digit by its base power and add.</p>
+        <p><b>Decimal integer → Another base:</b> Repeatedly divide by the target base and read remainders from bottom to top.</p>
+        <p><b>Binary ↔ Octal:</b> Make groups of 3 bits.</p>
+        <p><b>Binary ↔ Hexadecimal:</b> Make groups of 4 bits.</p>
+      </div>
+    </section>
+
+    <!-- BASIC RULES -->
+    <section class="paper">
+      <h2>02. Basic Rules Before Conversion ✍️</h2>
+
+      <div class="rule-grid">
+        <div class="mini-card">
+          <h3>Rule A · Base</h3>
+          <p>A base tells us how many symbols a number system uses.</p>
+          <p class="example">Binary → Base 2</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Rule B · Powers</h3>
+          <p>For whole numbers, powers begin at 0 on the right and increase towards the left.</p>
+          <p class="example">2³, 2², 2¹, 2⁰</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Rule C · Fractions</h3>
+          <p>After the radix point, powers become negative.</p>
+          <p class="example">2⁻¹, 2⁻², 2⁻³</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Rule D · Remainders</h3>
+          <p>For repeated division, reverse the remainder order.</p>
+          <p class="example">Bottom → Top</p>
+        </div>
+      </div>
+
+      <div class="diagram">
+        <h3>Place-value diagram</h3>
+        <p class="muted">Example: binary number 1011.01₂</p>
+
+        <div class="place-values">
+          <span>2³</span><span>2²</span><span>2¹</span><span>2⁰</span>
+          <span class="point">.</span>
+          <span>2⁻¹</span><span>2⁻²</span>
+        </div>
+
+        <div class="place-values digit-row">
+          <span>1</span><span>0</span><span>1</span><span>1</span>
+          <span class="point">.</span>
+          <span>0</span><span>1</span>
+        </div>
+
+        <p class="answer">= 8 + 0 + 2 + 1 + 0 + 0.25 = 11.25₁₀</p>
+      </div>
+    </section>
+
+    <!-- DECIMAL CONVERSIONS -->
+    <section class="paper">
+      <h2>03. Decimal to Other Number Systems</h2>
+      <p>
+        To convert a decimal integer to binary, octal or hexadecimal,
+        divide the number repeatedly by the target base. Write each
+        remainder and read the remainders in reverse order.
+      </p>
+
+      <details open>
+        <summary>Example A · Decimal to Binary</summary>
+        <p><b>Convert (29)₁₀ into binary.</b></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Operation</th><th>Quotient</th><th>Remainder</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>29 ÷ 2</td><td>14</td><td>1</td></tr>
+              <tr><td>14 ÷ 2</td><td>7</td><td>0</td></tr>
+              <tr><td>7 ÷ 2</td><td>3</td><td>1</td></tr>
+              <tr><td>3 ÷ 2</td><td>1</td><td>1</td></tr>
+              <tr><td>1 ÷ 2</td><td>0</td><td>1</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="working">
+          Remainders from bottom to top:
+          <strong>11101</strong>
+        </div>
+        <p class="answer">(29)₁₀ = (11101)₂</p>
+      </details>
+
+      <details>
+        <summary>Example B · Decimal to Octal</summary>
+        <p><b>Convert (86)₁₀ into octal.</b></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Operation</th><th>Quotient</th><th>Remainder</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>86 ÷ 8</td><td>10</td><td>6</td></tr>
+              <tr><td>10 ÷ 8</td><td>1</td><td>2</td></tr>
+              <tr><td>1 ÷ 8</td><td>0</td><td>1</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="working">
+          Read upwards: 1 → 2 → 6
+        </div>
+        <p class="answer">(86)₁₀ = (126)₈</p>
+      </details>
+
+      <details>
+        <summary>Example C · Decimal to Hexadecimal</summary>
+        <p><b>Convert (2479)₁₀ into hexadecimal.</b></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Operation</th><th>Quotient</th><th>Remainder</th><th>Symbol</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2479 ÷ 16</td><td>154</td><td>15</td><td>F</td></tr>
+              <tr><td>154 ÷ 16</td><td>9</td><td>10</td><td>A</td></tr>
+              <tr><td>9 ÷ 16</td><td>0</td><td>9</td><td>9</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="working">
+          Bottom to top: 9 → A → F
+        </div>
+        <p class="answer">(2479)₁₀ = (9AF)₁₆</p>
+      </details>
+
+      <div class="tip">
+        ✨ <b>Special case from the notes:</b>
+        (13)₁₀ = (1101)₂.
+        Always write the base as a subscript so that the number
+        system is clear.
+      </div>
+    </section>
+
+    <!-- ANY SYSTEM TO DECIMAL -->
+    <section class="paper">
+      <h2>04. Any Number System to Decimal</h2>
+      <p>
+        Multiply every digit by the corresponding power of its base,
+        then add all the values.
+      </p>
+
+      <div class="formula">
+        (dₙdₙ₋₁...d₀)ᵦ =
+        dₙ × bⁿ + ... + d₁ × b¹ + d₀ × b⁰
+      </div>
+
+      <details open>
+        <summary>Example A · Octal to Decimal</summary>
+        <p><b>Convert (126)₈ into decimal.</b></p>
+
+        <div class="working">
+          = 1 × 8² + 2 × 8¹ + 6 × 8⁰<br>
+          = 1 × 64 + 2 × 8 + 6 × 1<br>
+          = 64 + 16 + 6<br>
+          = 86
+        </div>
+
+        <p class="answer">(126)₈ = (86)₁₀</p>
+      </details>
+
+      <details>
+        <summary>Example B · Octal to Decimal (larger number)</summary>
+        <p><b>Convert (12570)₈ into decimal.</b></p>
+
+        <div class="working">
+          = 1 × 8⁴ + 2 × 8³ + 5 × 8² + 7 × 8¹ + 0 × 8⁰<br>
+          = 4096 + 1024 + 320 + 56 + 0<br>
+          = 5496
+        </div>
+
+        <p class="answer">(12570)₈ = (5496)₁₀</p>
+      </details>
+
+      <details>
+        <summary>Example C · Hexadecimal to Decimal</summary>
+        <p><b>Convert (B2D)₁₆ into decimal.</b></p>
+
+        <div class="working">
+          B = 11 and D = 13<br>
+          = B × 16² + 2 × 16¹ + D × 16⁰<br>
+          = 11 × 256 + 2 × 16 + 13 × 1<br>
+          = 2816 + 32 + 13<br>
+          = 2861
+        </div>
+
+        <p class="answer">(B2D)₁₆ = (2861)₁₀</p>
+      </details>
+
+      <details>
+        <summary>Example D · Binary to Decimal with a fraction</summary>
+        <p><b>Convert (110101.0111)₂ into decimal.</b></p>
+
+        <div class="working">
+          Integer part:<br>
+          = 1 × 2⁵ + 1 × 2⁴ + 0 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰<br>
+          = 32 + 16 + 0 + 4 + 0 + 1 = 53<br><br>
+
+          Fractional part:<br>
+          = 0 × 2⁻¹ + 1 × 2⁻² + 1 × 2⁻³ + 1 × 2⁻⁴<br>
+          = 0 + 0.25 + 0.125 + 0.0625 = 0.4375
+        </div>
+
+        <p class="answer">(110101.0111)₂ = (53.4375)₁₀</p>
+      </details>
+    </section>
+
+    <!-- BINARY TO OCTAL / HEX -->
+    <section class="paper">
+      <h2>05. Binary to Octal and Hexadecimal</h2>
+
+      <div class="mini-card">
+        <h3>Binary → Octal</h3>
+        <p>Make groups of 3 bits, starting at the binary point and moving outward.</p>
+        <p>Pad with zeros at the outside ends if necessary.</p>
+      </div>
+
+      <details open>
+        <summary>Example A · Binary to Octal</summary>
+        <p><b>Convert (11.01)₂ into octal.</b></p>
+
+        <div class="diagram">
+          <p>Group into 3 bits:</p>
+          <div class="bit-groups">
+            <span class="group-octal">011</span>
+            <span class="point">.</span>
+            <span class="group-octal">010</span>
+          </div>
+          <p>011₂ = 3₈ and 010₂ = 2₈</p>
+        </div>
+
+        <p class="answer">(11.01)₂ = (3.2)₈</p>
+      </details>
+
+      <div class="mini-card">
+        <h3>Binary → Hexadecimal</h3>
+        <p>Make groups of 4 bits on both sides of the binary point. Add zeros at the outer ends if needed.</p>
+      </div>
+
+      <details>
+        <summary>Example B · Binary to Hexadecimal</summary>
+        <p><b>Convert (110110.011101)₂ into hexadecimal.</b></p>
+
+        <div class="diagram">
+          <div class="bit-groups">
+            <span class="group-hex">0011</span>
+            <span class="group-hex">0110</span>
+            <span class="point">.</span>
+            <span class="group-hex">0111</span>
+            <span class="group-hex">0100</span>
+          </div>
+          <p>0011 = 3, 0110 = 6, 0111 = 7, 0100 = 4</p>
+        </div>
+
+        <p class="answer">(110110.011101)₂ = (36.74)₁₆</p>
+      </details>
+    </section>
+
+    <!-- OCTAL TO BINARY AND HEX -->
+    <section class="paper">
+      <h2>06. Octal to Binary and Hexadecimal</h2>
+
+      <details open>
+        <summary>Example A · Octal to Binary</summary>
+        <p><b>Convert (125)₈ into binary.</b></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Octal digit</th><th>3-bit binary</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>001</td></tr>
+              <tr><td>2</td><td>010</td></tr>
+              <tr><td>5</td><td>101</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="answer">(125)₈ = (001 010 101)₂</p>
+        <p class="muted">Leading zeros can be removed: (1010101)₂.</p>
+      </details>
+
+      <details>
+        <summary>Example B · Octal to Hexadecimal</summary>
+        <p><b>Convert (273.45)₈ into hexadecimal.</b></p>
+
+        <div class="working">
+          Step 1: Convert each octal digit to 3-bit binary.<br>
+          2 → 010, 7 → 111, 3 → 011<br>
+          4 → 100, 5 → 101<br><br>
+
+          Binary = 010111011.100101<br><br>
+
+          Step 2: Group into 4 bits, padding zeros at the outer ends.<br>
+          0000 1011 1011 . 1001 0100<br><br>
+
+          Step 3: Convert each group to hexadecimal.<br>
+          0000 = 0, 1011 = B, 1011 = B<br>
+          1001 = 9, 0100 = 4
+        </div>
+
+        <p class="answer">(273.45)₈ = (0BB.94)₁₆</p>
+      </details>
+    </section>
+
+    <!-- HEX TO BINARY AND OCTAL -->
+    <section class="paper">
+      <h2>07. Hexadecimal to Binary and Octal</h2>
+
+      <details open>
+        <summary>Example A · Hexadecimal to Binary</summary>
+        <p><b>Convert (25C.3AF)₁₆ into binary.</b></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Hex digit</th><th>4-bit binary</th></tr></thead>
+            <tbody>
+              <tr><td>2</td><td>0010</td></tr>
+              <tr><td>5</td><td>0101</td></tr>
+              <tr><td>C = 12</td><td>1100</td></tr>
+              <tr><td>3</td><td>0011</td></tr>
+              <tr><td>A = 10</td><td>1010</td></tr>
+              <tr><td>F = 15</td><td>1111</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="answer">
+          (25C.3AF)₁₆ = (0010 0101 1100.0011 1010 1111)₂
+        </p>
+      </details>
+
+      <details>
+        <summary>Example B · Hexadecimal to Octal</summary>
+        <p><b>Convert (FE9.37D)₁₆ into octal.</b></p>
+
+        <div class="working">
+          Step 1: Convert hexadecimal digits to 4-bit binary.<br>
+          F = 1111, E = 1110, 9 = 1001<br>
+          3 = 0011, 7 = 0111, D = 1101<br><br>
+
+          Binary = 111111101001.001101111101<br><br>
+
+          Step 2: Group into 3 bits, adding zeros at the outer ends.<br>
+          111 111 101 001 . 001 101 111 101<br><br>
+
+          Step 3: Convert each group to octal.<br>
+          111 = 7, 111 = 7, 101 = 5, 001 = 1<br>
+          001 = 1, 101 = 5, 111 = 7, 101 = 5
+        </div>
+
+        <p class="answer">(FE9.37D)₁₆ = (7751.1575)₈</p>
+      </details>
+    </section>
+
+    <!-- CONVERSION SUMMARY -->
+    <section class="paper">
+      <h2>08. All Conversion Routes at a Glance</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>From</th><th>To</th><th>Method</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Decimal</td><td>Binary</td><td>Repeated division by 2</td></tr>
+            <tr><td>Decimal</td><td>Octal</td><td>Repeated division by 8</td></tr>
+            <tr><td>Decimal</td><td>Hex</td><td>Repeated division by 16</td></tr>
+            <tr><td>Binary</td><td>Decimal</td><td>Positional powers of 2</td></tr>
+            <tr><td>Octal</td><td>Decimal</td><td>Positional powers of 8</td></tr>
+            <tr><td>Hex</td><td>Decimal</td><td>Positional powers of 16</td></tr>
+            <tr><td>Binary</td><td>Octal</td><td>Groups of 3 bits</td></tr>
+            <tr><td>Binary</td><td>Hex</td><td>Groups of 4 bits</td></tr>
+            <tr><td>Octal</td><td>Binary</td><td>Each digit → 3 bits</td></tr>
+            <tr><td>Hex</td><td>Binary</td><td>Each digit → 4 bits</td></tr>
+            <tr><td>Octal</td><td>Hex</td><td>Octal → Binary → Hex</td></tr>
+            <tr><td>Hex</td><td>Octal</td><td>Hex → Binary → Octal</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REVISION -->
+    <section class="paper revision">
+      <h2>09. Quick Revision Checklist 🌱</h2>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I understand positional weights and bases.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I can convert decimal integers by repeated division.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I can convert binary, octal and hexadecimal to decimal.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I can convert binary fractions into decimal.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I can group 3 bits for octal and 4 bits for hexadecimal.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox">
+        <span>I can convert octal ↔ binary ↔ hexadecimal.</span>
+      </label>
+
+      <div class="final-note">
+        <p>♡ Close your eyes and remember what you learned today.</p>
+        <p class="handwriting">Small steps every day make strong concepts.</p>
+        <strong>— BINNARY WITH DIKSHA ✿</strong>
+      </div>
+    </section>
+
+    <footer>
+      <p>MADE WITH ♡ FOR LEARNING</p>
+      <p>UNIT I · NUMBER SYSTEM · TOPIC 1.7</p>
+      <p>Keep learning. Keep growing. 🌿</p>
+    </footer>
+
+  </div>
+</body>
+</html>
